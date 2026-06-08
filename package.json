@@ -1,0 +1,28 @@
+{
+  "name": "llm-wire-gateway",
+  "version": "1.0.0",
+  "description": "One canonical IR, many LLM backends. A wire-protocol gateway that accepts Anthropic Messages / OpenAI Chat / OpenAI Responses requests and routes them to Claude, Codex (ChatGPT), or Gemini — translating each vendor's streaming wire format both ways.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "llm",
+    "gateway",
+    "anthropic",
+    "openai",
+    "gemini",
+    "codex",
+    "claude",
+    "proxy",
+    "sse",
+    "protocol-translation"
+  ],
+  "scripts": {
+    "start": "bun run src/server.ts",
+    "dev": "bun --watch run src/server.ts",
+    "test": "bun test"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.3.14",
+    "@types/node": "^25.9.2"
+  }
+}
